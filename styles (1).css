@@ -1,0 +1,113 @@
+body {
+    font-style:italic;
+    margin: 0;
+    padding 0;
+    background: #90EE90;
+    color: #333;
+}     
+     
+header {
+	  background: #4c2882;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+nav {
+    background: #252850;
+}
+
+nav ul {
+   list-style: none;
+   margin: 0;
+   padding 0;
+   display: flex;
+   justify-content: bold;
+}
+
+nav ul li {
+   margin: 0 1rem;
+}
+
+nav ul li a {
+   color: white;
+   text-decoration: none;
+   font-weight: bold;
+}
+
+nav ul li a {
+   text-decoration: underline;
+}
+
+main { 
+   display: flex;
+   margin: 20px;
+}
+
+article {
+   flex: 3;
+   margin-right: 20px;
+}
+
+aside {
+   flex: 1;
+   background: #e0f7fa;
+   padding: 15px;
+   border-radius: 8px;
+}
+
+section {
+   margin-bottom: 20px;
+}
+
+section img {
+   width: 100%;
+   border-radius: 8px;
+   margin-top: 10px;
+}
+
+footer {
+   background: #341539;
+   color: white;
+   text-align: center;
+   padding: 1rem
+}
+@media (max-width: 992px) {
+  main {
+      flex-direction: column;
+}
+
+  article {
+      margin-right: 0;
+}
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+  nav ul li {
+      margin: 0.5rem 0;
+}
+
+}
+@media (max-width: 600px) {
+  header {
+      font-size: 1.2rem;
+      padding: 1rem;
+}
+
+  nav ul li a {
+      font-size: 0.9rem;
+}
+
+  aside {
+    margin-top: 20px;
+}
+  section img {
+      border-radius: 4px;;
+}
+
+}
+   margin-top: 20px;
+}
